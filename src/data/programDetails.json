@@ -6,7 +6,7 @@
     "price": "£1300",
     "spotsLeft": 3,
     "nextCohort": "Next batch starting soon (date TBC)",
-    "checkoutUrl": "https://buy.stripe.com/8x28wR1SA3f7adedrA4sE00",
+    "checkoutUrl": "https://rivadata.learnworlds.com/payment",
     "highlights": ["SQL", "Excel", "Power BI", "Tableau", "Python", "Azure & Databricks"],
     "outcomes": [
       "Query and analyse data using SQL",
@@ -110,7 +110,7 @@
     "price": "£1800",
     "spotsLeft": 4,
     "nextCohort": "Next batch starting soon (date TBC)",
-    "checkoutUrl": "https://buy.stripe.com/6oUdRb1SA6rj2KMfzI4sE01",
+    "checkoutUrl": "https://rivadata.learnworlds.com/payment",
     "highlights": ["Advanced SQL", "Python", "PySpark", "Databricks", "Delta Lake", "Medallion", "Cloud (AWS/Azure)"],
     "outcomes": [
       "Build scalable data pipelines",
@@ -146,7 +146,7 @@
     "price": "£4999",
     "spotsLeft": 5,
     "nextCohort": "Next batch starting soon (date TBC)",
-    "checkoutUrl": "https://buy.stripe.com/eVq5kF1SA5nfade73c4sE02",
+    "checkoutUrl": "https://rivadata.learnworlds.com/payment",
     "highlights": ["Python", "Statistics", "ML", "Deep Learning", "LLM Apps", "Deployment"],
     "outcomes": [
       "Perform advanced analysis & EDA",
